@@ -3,148 +3,189 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LA TORNADE - PISCINE PARTY</title>
+
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;
  font-family:Arial,sans-serif;
- background:#090d18;
  color:white;
+ background:
+ linear-gradient(rgba(12,20,65,.78),rgba(12,20,65,.88)),
+ url('IMG_5421.jpeg') center center/cover fixed;
 }
 header{
- padding:25px 18px;
+ background:white;
  text-align:center;
- background:linear-gradient(135deg,#101d36,#172c50);
- border-bottom:3px solid #e8a52b;
+ padding:15px;
 }
-.logo{font-size:34px;font-weight:900;letter-spacing:2px}
-.logo span{color:#f5b735}
-header p{color:#d8deea}
+header img{
+ width:min(85%,390px);
+ max-height:155px;
+ object-fit:contain;
+}
 .hero{
- padding:65px 20px;
  text-align:center;
- background:linear-gradient(160deg,#172b4d,#090d18);
+ padding:45px 15px;
+ background:linear-gradient(135deg,rgba(20,65,190,.75),rgba(130,0,130,.55));
 }
-.hero h1{font-size:38px;margin:0 0 12px}
-.hero h1 span{color:#ffc247}
-.hero p{font-size:17px;color:#d8deea;line-height:1.6}
 .tag{
  display:inline-block;
- background:#e8a52b;
- color:#101522;
- padding:9px 17px;
- border-radius:25px;
+ background:#f000a8;
+ padding:10px 20px;
+ border-radius:30px;
  font-weight:bold;
- margin:12px 0;
 }
-section{padding:30px 18px;max-width:750px;margin:auto}
-h2{text-align:center;color:#ffc247;font-size:25px}
-.info{
- background:#131d30;
- border:1px solid #34445f;
- border-radius:15px;
- padding:20px;
- line-height:1.9;
- margin-top:20px;
+.hero h1{
+ font-size:38px;
+ color:#ffe83d;
+ text-shadow:3px 3px #ed00a8;
 }
-.tickets{display:grid;gap:18px;margin-top:22px}
-.ticket{
- background:#131d30;
- border:1px solid #34445f;
- border-radius:16px;
- padding:24px;
+.hero h2{color:#45f4e6}
+.hero p{font-size:19px;line-height:1.6}
+section{
+ max-width:750px;
+ margin:auto;
+ padding:25px 17px;
+}
+.section-title{
  text-align:center;
+ color:#ffe83d;
+ font-size:27px;
+ text-shadow:2px 2px #ed00a8;
 }
-.ticket h3{font-size:23px;margin:0 0 10px}
-.price{font-size:32px;font-weight:900;color:#ffc247}
-.ticket p{color:#d8deea}
+.programme,.ticket,.notice{
+ background:rgba(17,35,105,.91);
+ border:2px solid #668aff;
+ border-radius:20px;
+ padding:23px;
+ margin-top:20px;
+ box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+.programme{text-align:center}
+.programme p{font-size:20px;font-weight:900}
+.pink{color:#ff54d2}
+.yellow{color:#ffe83d}
+.turquoise{color:#45f4e6}
+.tickets{display:grid;gap:22px}
+.ticket{text-align:center}
+.ticket h3{font-size:27px}
+.ticket .price{
+ font-size:40px;
+ font-weight:900;
+ margin:18px 0;
+}
+.ticket p{font-size:17px;color:#fff}
+.female{border:3px solid #ed00a8}
+.female h3,.female .price{color:#ff54d2}
+.male{border:3px solid #318cff}
+.male h3,.male .price{color:#65aaff}
 button{
- border:0;
- border-radius:10px;
- background:#ffc247;
- color:#111827;
- font-size:17px;
- font-weight:bold;
- padding:15px 20px;
  width:100%;
- margin-top:12px;
+ border:0;
+ border-radius:35px;
+ padding:17px;
+ margin-top:15px;
+ background:#ffe83d;
+ color:#17265c;
+ font-size:17px;
+ font-weight:900;
  cursor:pointer;
 }
 .notice{
- background:#282033;
- border-left:4px solid #ffc247;
- padding:15px;
- border-radius:8px;
- line-height:1.6;
+ border-color:#ffe83d;
+ line-height:1.7;
+}
+.contact{
+ background:#ed00a8;
+ text-align:center;
+ border-radius:18px;
+ padding:22px;
  margin-top:20px;
 }
+.contact a{color:white;font-weight:bold;font-size:20px}
 footer{
  text-align:center;
- padding:25px;
- color:#aab4c6;
- background:#080b12;
- font-size:13px;
+ background:rgba(5,12,40,.95);
+ padding:25px 12px;
+ line-height:1.8;
+}
+@media(max-width:400px){
+ .hero h1{font-size:31px}
+ .ticket h3{font-size:23px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">LA <span>TORNADE</span></div>
- <p>CHEZ KEMO présente</p>
+ <img src="IMG_5422.jpeg" alt="Logo LA TORNADE">
 </header>
 
 <div class="hero">
  <div class="tag">JEUDI 24 DÉCEMBRE 2026</div>
- <h1>POOL <span>PARTY</span></h1>
- <p>Prépare-toi pour une nuit exceptionnelle !<br>
- De 18H à 06H</p>
+ <h1>PISCINE PARTY</h1>
+ <h2>LE DERNIER KIFFEMENT DE L'ANNÉE !</h2>
+ <p>18H À 06H<br>Une nuit exceptionnelle t'attend !</p>
 </div>
 
 <section>
- <h2>LES INFORMATIONS</h2>
- <div class="info">
-  <strong>Événement :</strong> LA TORNADE – PISCINE PARTY<br>
-  <strong>Date :</strong> Jeudi 24 décembre 2026<br>
-  <strong>Horaires :</strong> 18H à 06H<br>
-  <strong>Lieu :</strong> La Royale des Douceurs, Angré Chu<br>
-  <strong>Paiement :</strong> Wave uniquement
+ <h2 class="section-title">AU PROGRAMME</h2>
+ <div class="programme">
+  <p class="pink">PISCINE PARTY</p>
+  <p class="yellow">AMBIANCE DJ</p>
+  <p class="turquoise">PRESTATION D'ARTISTE</p>
+  <p class="pink">BARBECUE · CHICHA · ALCOOL</p>
+  <p class="yellow">10 MIN DANS LE NOIR</p>
+  <p class="turquoise">ON VIENT EN GBONHI !!!</p>
  </div>
 </section>
 
 <section>
- <h2>RÉSERVE TON TICKET</h2>
+ <h2 class="section-title">CHOISIS TON TICKET</h2>
+
  <div class="tickets">
-  <div class="ticket">
-   <h3>ENTRÉE FEMME</h3>
-   <div class="price">3 000 F</div>
-   <p>Ticket électronique – Femme</p>
-   <button onclick="window.open('https://pay.wave.com/m/M_ci_luZRAwn2-rT6/c/ci/?amount=3000','_blank')">
+
+  <div class="ticket female">
+   <h3>🍑 TICKET FEMME</h3>
+   <div class="price">3 000 F CFA</div>
+   <p>Entrée Femme – Réservation en ligne</p>
+   <button onclick="window.location.href='https://pay.wave.com/m/M_ci_luZRAwn2-rT6/c/ci/?amount=3000'">
     PAYER AVEC WAVE
    </button>
   </div>
 
-  <div class="ticket">
-   <h3>ENTRÉE HOMME</h3>
-   <div class="price">5 000 F</div>
-   <p>Ticket électronique – Homme</p>
-   <button onclick="window.open('https://pay.wave.com/m/M_ci_luZRAwn2-rT6/c/ci/?amount=5000','_blank')">
+  <div class="ticket male">
+   <h3>🍆 TICKET HOMME</h3>
+   <div class="price">5 000 F CFA</div>
+   <p>Entrée Homme – Réservation en ligne</p>
+   <button onclick="window.location.href='https://pay.wave.com/m/M_ci_luZRAwn2-rT6/c/ci/?amount=5000'">
     PAYER AVEC WAVE
    </button>
   </div>
+
  </div>
 
  <div class="notice">
-  <strong>Important :</strong> Le tarif sur place le jour de l'événement est de 10 000 F CFA.
-  Les paiements en ligne seront vérifiés avant la délivrance des tickets électroniques.
+  <strong>INFORMATION IMPORTANTE</strong><br>
+  Tarif sur place le jour de l'événement : 10 000 F CFA.<br><br>
+  Paiement des réservations en ligne par Wave uniquement. Les paiements seront vérifiés avant la délivrance des tickets électroniques.
+ </div>
+
+ <div class="contact">
+  <h2>UNE QUESTION ?</h2>
+  Contacte l'organisation<br><br>
+  <a href="tel:0788593353">07 88 59 33 53</a>
  </div>
 </section>
 
 <footer>
- LA TORNADE – PISCINE PARTY<br>
- CHEZ KEMO · 24 DÉCEMBRE 2026
+ <strong>LA TORNADE – PISCINE PARTY</strong><br>
+ CHEZ KEMO · 24 DÉCEMBRE 2026<br>
+ ANGRE CHU · LA ROYALE DES DOUCEURS
 </footer>
 
 </body>
